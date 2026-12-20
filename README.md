@@ -30,7 +30,7 @@ A full-stack restaurant application built with **React, Node.js, Express.js, and
 
 ### 🎟️ QueueApp | Full-Stack Queue Management System
 
-**Individual project**
+**Independent project**
 
 A queue management application built with **React, Node.js, Express.js, and MongoDB**. Customers can join queues through QR codes, receive sequential tickets, and check their status. The backend includes JWT-protected REST APIs and integration tests using Supertest.
 
