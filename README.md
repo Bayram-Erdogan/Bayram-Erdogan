@@ -1,82 +1,60 @@
 # 👋 Hi, I'm Bayram Erdogan
 
-### Software Engineering Student | Developer | QA Enthusiast
+### Software Engineering Student | Backend & Full-Stack Development
 
 🎓 Software Engineering student at **Metropolia University of Applied Sciences**, Finland.
 
-I am interested in software development, database systems, software testing, and building reliable applications.
-
-- 💻 Working on Java-based software projects
-- 🧪 Interested in Quality Assurance and automated testing
-- 🗄️ Learning database design and management
-- 🚀 Exploring CI/CD, Docker, and software engineering practices
-- 🤝 Enjoy collaborating on team projects
-
----
+I build full-stack and backend applications, with an interest in software testing, databases, and reliable software. My projects include independent web applications and collaborative university work. I also hold the **ISTQB Certified Tester – Foundation Level (CTFL)** certification.
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages**
-- Java
-- SQL
-
-**Frameworks & Libraries**
-- JavaFX
-- Hibernate
-- JUnit 5
-- Mockito
-- TestFX
-
-**Database**
-- MariaDB
-
-**Development & DevOps**
-- Git & GitHub
-- Maven
-- Docker
-- Jenkins
-- SonarQube
-- JaCoCo
-
----
+- **Languages:** JavaScript, Java, Python, SQL
+- **Frontend:** React, HTML, CSS
+- **Backend:** Node.js, Express.js, REST APIs, JWT, Hibernate/JPA
+- **Databases:** MySQL, MariaDB, MongoDB
+- **Testing:** Jest, Supertest, Vitest, JUnit
+- **DevOps & Tools:** Git, GitHub, Docker, Docker Compose, Jenkins, Nginx
 
 ## 🚀 Featured Projects
 
-### 📚 EduJournal – Teacher's Gradebook and Report Card System
+### 🍽️ Zestify | Full-Stack Restaurant Management Application
 
-[![EduJournal](https://img.shields.io/badge/Project-EduJournal-blue)](https://github.com/Bayram-Erdogan/SWE-Project)
+**Independent project**
 
-A collaborative software engineering project developed by **Team Lucky7** at Metropolia University of Applied Sciences.
+A full-stack restaurant application built with **React, Node.js, Express.js, and MySQL**. Includes REST APIs, authentication and role-based authorization, Stripe payment integration, automated tests, and Docker-based development environments.
 
-A JavaFX desktop application designed to help teachers manage student grades, calculate weighted averages, and generate report cards.
+### 🎟️ QueueApp | Full-Stack Queue Management System
 
-**My Role:**
-- Developer / QA
-- Sprint 2 Scrum Master – Requirements & Database
-- Sprint 7 Scrum Master – Quality Assurance & Testing
+**Individual internship project**
 
-**Technologies:** Java 21, JavaFX, Hibernate, MariaDB, JUnit 5, Mockito, Docker, Jenkins.
+A queue management application built with **React, Node.js, Express.js, and MongoDB**. Customers can join queues through QR codes, receive sequential tickets, and check their status. The backend includes JWT-protected REST APIs and integration tests using Supertest.
 
-🔗 [View My Repository](https://github.com/Bayram-Erdogan/SWE-Project)
+🔗 **[Live Demo on Render](https://qms-frontend-y5g0.onrender.com/)**
 
-🔗 [Original Team Repository](https://github.com/GrigoriiTishchuk/SWE-Project)
+### 📚 EduJournal | Student Grade Management System
 
----
+**University team project | Team Lucky7 | Metropolia UAS**
+
+A Java-based gradebook application for managing student records, calculating grades, and generating report cards.
+
+**My contributions:**
+- Backend development and software testing
+- Scrum Master responsibilities during Sprint 2 (requirements and database) and Sprint 7 (quality assurance and testing)
+- Collaboration in an Agile team
+
+**Project stack:** Java 21, JavaFX, Hibernate, MariaDB, JUnit 5, Mockito, Docker, Jenkins.
+
+🔗 [My repository](https://github.com/Bayram-Erdogan/SWE-Project) · [Original team repository](https://github.com/GrigoriiTishchuk/SWE-Project)
 
 ## 🎯 Current Focus
 
-- Improving software development skills
-- Writing maintainable and testable code
-- Learning software architecture and design
-- Improving automated testing practices
-- Exploring DevOps and CI/CD workflows
-
----
+- Strengthening backend and full-stack development skills
+- Writing maintainable, testable code
+- Improving software architecture and automated testing practices
 
 ## 📫 Connect With Me
 
-- GitHub: [Bayram-Erdogan](https://github.com/Bayram-Erdogan)
+- [LinkedIn](https://www.linkedin.com/in/bayramerdogan/)
+- [GitHub](https://github.com/Bayram-Erdogan)
 
----
-
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
