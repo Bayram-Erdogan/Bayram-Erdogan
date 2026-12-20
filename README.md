@@ -23,11 +23,21 @@ I build full-stack and backend applications, with an interest in software testin
 
 A full-stack restaurant application built with **React, Node.js, Express.js, and MySQL**. Includes REST APIs, authentication and role-based authorization, Stripe payment integration, automated tests, and Docker-based development environments.
 
+<p align="center">
+  <img src="zestify-home.webp" width="48%" alt="Zestify Homepage">
+  <img src="zestify-admin-dashboard.webp" width="48%" alt="Zestify Menu">
+</p>
+
 ### 🎟️ QueueApp | Full-Stack Queue Management System
 
 **Individual internship project**
 
 A queue management application built with **React, Node.js, Express.js, and MongoDB**. Customers can join queues through QR codes, receive sequential tickets, and check their status. The backend includes JWT-protected REST APIs and integration tests using Supertest.
+
+<p align="center">
+  <img src="queueapp-home.webp" width="48%" alt="QueueApp Dashboard">
+  <img src="queueapp-queue-details.webp" width="48%" alt="QueueApp QR Code">
+</p>
 
 🔗 **[Live Demo on Render](https://qms-frontend-y5g0.onrender.com/)**
 
