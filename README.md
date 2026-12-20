@@ -35,6 +35,8 @@ A queue management application built with **React, Node.js, Express.js, and Mong
 
 **University team project | Team Lucky7 | Metropolia UAS**
 
+[![Demo – click to watch](https://img.shields.io/badge/▶%20Watch%20Demo-blue?style=for-the-badge)](https://github.com/user-attachments/assets/b260fe9f-2107-4b23-8744-ab71ecb2aaec)
+
 A Java-based gradebook application for managing student records, calculating grades, and generating report cards.
 
 **My contributions:**
